@@ -37,7 +37,7 @@ export default function Chatbot() {
           className="fixed right-6 bottom-6 w-14 h-14 rounded-full bg-gradient-to-tr from-blue-500 to-indigo-600 text-white shadow-xl hover:shadow-2xl flex items-center justify-center transition-all duration-300 transform hover:-translate-y-1 hover:scale-105 z-50 cursor-pointer"
           aria-label="Open BITS Pilani Assistant"
         >
-           <img src="/public/bot.png" alt="BITS Pilani Assistant" />
+           <img src="/bot.png" alt="BITS Pilani Assistant" />
           <MessageSquare className="w-6 h-6 animate-pulse" />
         </button>
       )}
